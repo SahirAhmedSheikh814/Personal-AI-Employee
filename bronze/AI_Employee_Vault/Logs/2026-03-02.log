@@ -1,0 +1,714 @@
+2026-03-02 16:43:19,635 - Orchestrator - INFO - ============================================================
+2026-03-02 16:43:19,635 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 16:43:19,636 - Orchestrator - INFO - ============================================================
+2026-03-02 16:43:19,636 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 16:43:19,636 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 16:43:19,637 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 16:43:19,637 - Orchestrator - INFO - ============================================================
+2026-03-02 16:43:19,637 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 16:43:19,657 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 16:43:19,679 - Orchestrator - INFO - Dashboard updated
+2026-03-02 16:43:19,685 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 16:43:25,273 - FileSystemWatcher - INFO - Loaded 5 previously processed file hashes
+2026-03-02 16:43:25,274 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 16:43:25,276 - FileSystemWatcher - INFO - Starting FileSystemWatcher with watchdog (instant detection)
+2026-03-02 16:43:25,277 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 16:43:25,278 - FileSystemWatcher - INFO - Vault path: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 16:43:25,279 - FileSystemWatcher - INFO - Watching Inbox folder: F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Inbox
+2026-03-02 16:43:25,280 - FileSystemWatcher - INFO - Scanning for existing files in Inbox...
+2026-03-02 16:43:25,285 - FileSystemWatcher - INFO - No existing files to process
+2026-03-02 16:43:25,290 - FileSystemWatcher - INFO - Watchdog observer started - waiting for new files...
+2026-03-02 16:43:25,291 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-03-02 16:43:25,291 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 16:43:29,685 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 16:43:29,687 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 16:43:29,707 - Orchestrator - INFO - Dashboard updated
+2026-03-02 16:43:29,719 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 16:43:39,720 - Orchestrator - INFO - 
+--- Cycle 2 ---
+2026-03-02 16:43:39,721 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 16:43:39,726 - Orchestrator - INFO - Dashboard updated
+2026-03-02 16:43:39,732 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 16:43:49,733 - Orchestrator - INFO - 
+--- Cycle 3 ---
+2026-03-02 16:43:49,734 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 16:43:49,739 - Orchestrator - INFO - Dashboard updated
+2026-03-02 16:43:49,745 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 16:44:05,617 - FileSystemWatcher - INFO - Watcher stopped by user
+2026-03-02 16:44:05,618 - FileSystemWatcher - INFO - Watcher shutdown complete
+2026-03-02 17:04:41,128 - Orchestrator - INFO - ============================================================
+2026-03-02 17:04:41,146 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 17:04:41,146 - Orchestrator - INFO - ============================================================
+2026-03-02 17:04:41,146 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 17:04:41,147 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 17:04:41,147 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 17:04:41,148 - Orchestrator - INFO - ============================================================
+2026-03-02 17:04:41,148 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 17:04:41,149 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:04:41,205 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:04:41,216 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:04:51,217 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 17:04:51,218 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:04:51,247 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:04:51,259 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:04:54,444 - Orchestrator - INFO - 
+Stopped by user
+2026-03-02 17:41:28,615 - FileSystemWatcher - INFO - Loaded 5 previously processed file hashes
+2026-03-02 17:41:28,633 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 17:41:28,634 - FileSystemWatcher - INFO - Starting FileSystemWatcher with watchdog (instant detection)
+2026-03-02 17:41:28,634 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 17:41:28,634 - FileSystemWatcher - INFO - Vault path: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 17:41:28,634 - FileSystemWatcher - INFO - Watching Inbox folder: F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Inbox
+2026-03-02 17:41:28,635 - FileSystemWatcher - INFO - Scanning for existing files in Inbox...
+2026-03-02 17:41:28,648 - FileSystemWatcher - INFO - No existing files to process
+2026-03-02 17:41:28,651 - FileSystemWatcher - INFO - Watchdog observer started - waiting for new files...
+2026-03-02 17:41:28,651 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-03-02 17:41:28,652 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 17:41:30,375 - Orchestrator - INFO - ============================================================
+2026-03-02 17:41:30,376 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 17:41:30,378 - Orchestrator - INFO - ============================================================
+2026-03-02 17:41:30,378 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 17:41:30,384 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 17:41:30,385 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 17:41:30,386 - Orchestrator - INFO - ============================================================
+2026-03-02 17:41:30,387 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 17:41:30,387 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:41:30,418 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:41:30,424 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:41:40,425 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 17:41:40,426 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:41:40,447 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:41:40,459 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:41:50,461 - Orchestrator - INFO - 
+--- Cycle 2 ---
+2026-03-02 17:41:50,462 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:41:50,483 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:41:50,504 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:42:00,506 - Orchestrator - INFO - 
+--- Cycle 3 ---
+2026-03-02 17:42:00,510 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:42:00,586 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:42:00,601 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:42:10,603 - Orchestrator - INFO - 
+--- Cycle 4 ---
+2026-03-02 17:42:10,603 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:42:10,614 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:42:10,626 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:42:20,627 - Orchestrator - INFO - 
+--- Cycle 5 ---
+2026-03-02 17:42:20,627 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:42:20,635 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:42:20,642 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:42:30,644 - Orchestrator - INFO - 
+--- Cycle 6 ---
+2026-03-02 17:42:30,645 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:42:30,727 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:42:30,734 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:42:40,736 - Orchestrator - INFO - 
+--- Cycle 7 ---
+2026-03-02 17:42:40,736 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:42:40,741 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:42:40,747 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:42:50,748 - Orchestrator - INFO - 
+--- Cycle 8 ---
+2026-03-02 17:42:50,748 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:42:50,755 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:42:50,762 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:43:00,763 - Orchestrator - INFO - 
+--- Cycle 9 ---
+2026-03-02 17:43:00,763 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:43:00,770 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:43:00,777 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:43:10,779 - Orchestrator - INFO - 
+--- Cycle 10 ---
+2026-03-02 17:43:10,780 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:43:10,797 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:43:10,811 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:43:20,812 - Orchestrator - INFO - 
+--- Cycle 11 ---
+2026-03-02 17:43:20,814 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:43:20,844 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:43:20,862 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:43:30,863 - Orchestrator - INFO - 
+--- Cycle 12 ---
+2026-03-02 17:43:30,865 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:43:30,887 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:43:30,907 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:43:40,908 - Orchestrator - INFO - 
+--- Cycle 13 ---
+2026-03-02 17:43:40,909 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:43:40,923 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:43:40,937 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:43:50,939 - Orchestrator - INFO - 
+--- Cycle 14 ---
+2026-03-02 17:43:50,940 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:43:50,951 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:43:50,962 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:44:00,963 - Orchestrator - INFO - 
+--- Cycle 15 ---
+2026-03-02 17:44:00,963 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:44:00,972 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:44:00,980 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:44:10,981 - Orchestrator - INFO - 
+--- Cycle 16 ---
+2026-03-02 17:44:10,982 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:44:10,989 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:44:10,997 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=6
+2026-03-02 17:44:13,128 - FileSystemWatcher - INFO - File created: Ecommerce.xlsx
+2026-03-02 17:44:13,198 - FileSystemWatcher - INFO - Processing file: Ecommerce.xlsx
+2026-03-02 17:44:13,252 - FileSystemWatcher - INFO - Moved Ecommerce.xlsx to Needs_Action
+2026-03-02 17:44:13,256 - FileSystemWatcher - INFO - Created action file: FILE_468ad832_Ecommerce.md
+2026-03-02 17:44:13,258 - FileSystemWatcher - ERROR - Could not calculate hash for Ecommerce.xlsx: [Errno 2] No such file or directory: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\Ecommerce.xlsx'
+2026-03-02 17:44:20,999 - Orchestrator - INFO - 
+--- Cycle 17 ---
+2026-03-02 17:44:21,000 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:44:21,007 - Orchestrator - INFO - Found 1 file(s) to process
+2026-03-02 17:44:21,008 - Orchestrator - INFO - ============================================================
+2026-03-02 17:44:21,010 - Orchestrator - INFO - AUTO-PROCESSING WITH QWEN CODE (FULL PERMISSIONS)
+2026-03-02 17:44:21,012 - Orchestrator - INFO - Files: 1
+2026-03-02 17:44:21,013 - Orchestrator - INFO -    - FILE_468ad832_Ecommerce.md
+2026-03-02 17:44:21,015 - Orchestrator - INFO - ============================================================
+2026-03-02 17:44:21,017 - Orchestrator - INFO - Running Qwen Code with FULL PERMISSIONS...
+2026-03-02 17:45:26,139 - Orchestrator - ERROR - Error: argument of type 'NoneType' is not iterable
+Traceback (most recent call last):
+  File "F:\Personal-AI-Employee\bronze\scripts\orchestrator.py", line 290, in process_with_qwen_auto
+    completed = '<promise>TASK_COMPLETE</promise>' in result.stdout or result.returncode == 0
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable
+2026-03-02 17:45:26,166 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:45:26,174 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=1, Approved=0, Done=6
+2026-03-02 17:45:36,176 - Orchestrator - INFO - 
+--- Cycle 18 ---
+2026-03-02 17:45:36,177 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:45:36,183 - Orchestrator - INFO - Found 1 file(s) to process
+2026-03-02 17:45:36,186 - Orchestrator - INFO - ============================================================
+2026-03-02 17:45:36,187 - Orchestrator - INFO - AUTO-PROCESSING WITH QWEN CODE (FULL PERMISSIONS)
+2026-03-02 17:45:36,188 - Orchestrator - INFO - Files: 1
+2026-03-02 17:45:36,189 - Orchestrator - INFO -    - FILE_468ad832_Ecommerce.md
+2026-03-02 17:45:36,189 - Orchestrator - INFO - ============================================================
+2026-03-02 17:45:36,190 - Orchestrator - INFO - Running Qwen Code with FULL PERMISSIONS...
+2026-03-02 17:46:27,850 - Orchestrator - INFO - Qwen output (first 1000 chars):
+2026-03-02 17:46:27,850 - Orchestrator - INFO - It appears the tool permissions are being declined at a higher level. Let me provide you with the exact commands to execute manually:
+
+---
+
+## Task Analysis Complete
+
+**File:** `FILE_468ad832_Ecommerce.md`
+- **Type:** File review (Ecommerce.xlsx metadata)
+- **Priority:** Normal
+- **Status:** Ready for completion
+
+**Actions Required:**
+
+1. **Move the action file to Done:**
+   ```cmd
+   move "Needs_Action\FILE_468ad832_Ecommerce.md" "Done\FILE_468ad832_Ecommerce.md"
+   ```
+
+2. **Update Dashboard.md:**
+   - Change **Pending Actions** from `1` to `0`
+   - Change **Completed Today** from `0` to `1`
+   - Update **Last Activity** to current time
+   - Add to **Recent Activity**:
+     ```markdown
+     - ✅ **[17:46]** Processed `FILE_468ad832_Ecommerce.md` - Ecommerce.xlsx review completed (auto-approved)
+     ```
+   - Remove from **Needs Action** section:
+     - Remove the line for this file (if listed)
+
+---
+
+Since I cannot execute the commands directly due to permission restrictions, please 
+2026-03-02 17:46:27,856 - Orchestrator - INFO - Qwen Code completed processing
+2026-03-02 17:46:27,861 - Orchestrator - INFO - Moved to Done: FILE_468ad832_Ecommerce.md (Qwen processed)
+2026-03-02 17:46:27,868 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:46:27,877 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:46:37,880 - Orchestrator - INFO - 
+--- Cycle 19 ---
+2026-03-02 17:46:37,881 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:46:37,890 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:46:37,896 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:46:47,897 - Orchestrator - INFO - 
+--- Cycle 20 ---
+2026-03-02 17:46:47,899 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:46:47,934 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:46:47,950 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:46:57,951 - Orchestrator - INFO - 
+--- Cycle 21 ---
+2026-03-02 17:46:57,951 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:46:57,989 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:46:58,003 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:47:08,004 - Orchestrator - INFO - 
+--- Cycle 22 ---
+2026-03-02 17:47:08,006 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:47:08,037 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:47:08,053 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:47:18,058 - Orchestrator - INFO - 
+--- Cycle 23 ---
+2026-03-02 17:47:18,060 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:47:18,089 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:47:18,104 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:47:28,105 - Orchestrator - INFO - 
+--- Cycle 24 ---
+2026-03-02 17:47:28,106 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:47:28,120 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:47:28,136 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:47:38,137 - Orchestrator - INFO - 
+--- Cycle 25 ---
+2026-03-02 17:47:38,139 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:47:38,172 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:47:38,186 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:47:48,187 - Orchestrator - INFO - 
+--- Cycle 26 ---
+2026-03-02 17:47:48,189 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:47:48,224 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:47:48,240 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:47:58,241 - Orchestrator - INFO - 
+--- Cycle 27 ---
+2026-03-02 17:47:58,242 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:47:58,257 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:47:58,272 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:48:08,273 - Orchestrator - INFO - 
+--- Cycle 28 ---
+2026-03-02 17:48:08,274 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:48:08,307 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:48:08,321 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:48:18,322 - Orchestrator - INFO - 
+--- Cycle 29 ---
+2026-03-02 17:48:18,323 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:48:18,353 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:48:18,364 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:48:28,365 - Orchestrator - INFO - 
+--- Cycle 30 ---
+2026-03-02 17:48:28,366 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:48:28,400 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:48:28,411 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:48:38,412 - Orchestrator - INFO - 
+--- Cycle 31 ---
+2026-03-02 17:48:38,414 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:48:38,448 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:48:38,457 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:48:48,460 - Orchestrator - INFO - 
+--- Cycle 32 ---
+2026-03-02 17:48:48,461 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:48:48,482 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:48:48,495 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:48:58,496 - Orchestrator - INFO - 
+--- Cycle 33 ---
+2026-03-02 17:48:58,496 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:48:58,507 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:48:58,514 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:49:08,515 - Orchestrator - INFO - 
+--- Cycle 34 ---
+2026-03-02 17:49:08,515 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:49:08,524 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:49:08,530 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:49:18,531 - Orchestrator - INFO - 
+--- Cycle 35 ---
+2026-03-02 17:49:18,533 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:49:18,560 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:49:18,586 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:49:28,589 - Orchestrator - INFO - 
+--- Cycle 36 ---
+2026-03-02 17:49:28,590 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:49:28,608 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:49:28,622 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:49:38,623 - Orchestrator - INFO - 
+--- Cycle 37 ---
+2026-03-02 17:49:38,624 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:49:38,648 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:49:38,671 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:49:48,672 - Orchestrator - INFO - 
+--- Cycle 38 ---
+2026-03-02 17:49:48,673 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:49:48,699 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:49:48,712 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:49:58,713 - Orchestrator - INFO - 
+--- Cycle 39 ---
+2026-03-02 17:49:58,714 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:49:58,732 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:49:58,746 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=7
+2026-03-02 17:50:02,881 - Orchestrator - INFO - 
+Stopped by user
+2026-03-02 17:55:50,636 - FileSystemWatcher - INFO - File created: Data.docx
+2026-03-02 17:55:50,659 - FileSystemWatcher - INFO - Processing file: Data.docx
+2026-03-02 17:55:50,681 - FileSystemWatcher - INFO - Moved Data.docx to Needs_Action
+2026-03-02 17:55:50,684 - FileSystemWatcher - INFO - Created action file: FILE_b329be10_Data.md
+2026-03-02 17:55:50,685 - FileSystemWatcher - ERROR - Could not calculate hash for Data.docx: [Errno 2] No such file or directory: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\Data.docx'
+2026-03-02 17:56:37,991 - Orchestrator - INFO - ============================================================
+2026-03-02 17:56:37,991 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 17:56:37,992 - Orchestrator - INFO - ============================================================
+2026-03-02 17:56:37,992 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 17:56:37,992 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 17:56:37,993 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 17:56:37,993 - Orchestrator - INFO - ============================================================
+2026-03-02 17:56:37,993 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 17:56:37,993 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:56:37,995 - Orchestrator - INFO - Found 1 file(s) to process
+2026-03-02 17:56:37,995 - Orchestrator - INFO - ============================================================
+2026-03-02 17:56:37,995 - Orchestrator - INFO - AUTO-PROCESSING WITH QWEN CODE (FULL PERMISSIONS)
+2026-03-02 17:56:37,996 - Orchestrator - INFO - Files: 1
+2026-03-02 17:56:37,996 - Orchestrator - INFO -    - FILE_b329be10_Data.md
+2026-03-02 17:56:37,996 - Orchestrator - INFO - ============================================================
+2026-03-02 17:56:37,996 - Orchestrator - INFO - Running Qwen Code with FULL PERMISSIONS...
+2026-03-02 17:57:13,618 - Orchestrator - INFO - Qwen output (first 1000 chars):
+2026-03-02 17:57:13,705 - Orchestrator - INFO - Qwen Code completed processing
+2026-03-02 17:57:13,707 - Orchestrator - INFO - Moved to Done: FILE_b329be10_Data.md (Qwen processed)
+2026-03-02 17:57:13,715 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:57:13,729 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=8
+2026-03-02 17:57:23,729 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 17:57:23,731 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 17:57:23,758 - Orchestrator - INFO - Dashboard updated
+2026-03-02 17:57:23,774 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=8
+2026-03-02 17:57:25,670 - Orchestrator - INFO - 
+Stopped by user
+2026-03-02 19:10:01,529 - FileSystemWatcher - INFO - Watcher stopped by user
+2026-03-02 19:10:01,676 - FileSystemWatcher - INFO - Watcher shutdown complete
+2026-03-02 19:12:00,544 - FileSystemWatcher - INFO - Loaded 7 previously processed file hashes
+2026-03-02 19:12:00,544 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 19:12:00,544 - FileSystemWatcher - INFO - Starting FileSystemWatcher with watchdog (instant detection)
+2026-03-02 19:12:00,545 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 19:12:00,545 - FileSystemWatcher - INFO - Vault path: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 19:12:00,545 - FileSystemWatcher - INFO - Watching Inbox folder: F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Inbox
+2026-03-02 19:12:00,546 - FileSystemWatcher - INFO - Scanning for existing files in Inbox...
+2026-03-02 19:12:00,587 - FileSystemWatcher - INFO - Found existing file: Freight in.xlsx
+2026-03-02 19:12:00,587 - FileSystemWatcher - INFO - Found 1 existing file(s) to process
+2026-03-02 19:12:00,590 - FileSystemWatcher - INFO - Processing file: Freight in.xlsx
+2026-03-02 19:12:00,599 - FileSystemWatcher - INFO - Moved Freight in.xlsx to Needs_Action
+2026-03-02 19:12:00,600 - FileSystemWatcher - INFO - Created action file: FILE_2ebb6bea_Freight in.md
+2026-03-02 19:12:00,602 - FileSystemWatcher - INFO - Watchdog observer started - waiting for new files...
+2026-03-02 19:12:00,604 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-03-02 19:12:00,605 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 19:12:05,584 - Orchestrator - INFO - ============================================================
+2026-03-02 19:12:05,585 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 19:12:05,585 - Orchestrator - INFO - ============================================================
+2026-03-02 19:12:05,585 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 19:12:05,585 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 19:12:05,586 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 19:12:05,591 - Orchestrator - INFO - ============================================================
+2026-03-02 19:12:05,591 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 19:12:05,592 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 19:12:05,593 - Orchestrator - INFO - Found 1 file(s) to process
+2026-03-02 19:12:05,594 - Orchestrator - INFO - ============================================================
+2026-03-02 19:12:05,594 - Orchestrator - INFO - AUTO-PROCESSING WITH QWEN CODE (FULL PERMISSIONS)
+2026-03-02 19:12:05,594 - Orchestrator - INFO - Files: 1
+2026-03-02 19:12:05,594 - Orchestrator - INFO -    - FILE_2ebb6bea_Freight in.md
+2026-03-02 19:12:05,595 - Orchestrator - INFO - ============================================================
+2026-03-02 19:12:05,595 - Orchestrator - INFO - Running Qwen Code with FULL PERMISSIONS...
+2026-03-02 19:14:15,778 - Orchestrator - INFO - Qwen output (first 1000 chars):
+2026-03-02 19:14:15,779 - Orchestrator - INFO - The system is declining tool permissions even though the permissions file shows they're granted. This appears to be a system-level restriction. Let me provide you with the exact commands to execute directly:
+
+---
+
+## Files to Process
+
+**Source files in Needs_Action:**
+- `FILE_2ebb6bea_Freight in.md` (action file)
+- `Freight in.xlsx` (source Excel file)
+
+**Task type:** Simple file review (auto-approved per Company Handbook)
+
+---
+
+## Commands to Execute
+
+Run these commands in your terminal:
+
+```batch
+cd F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+
+move "Needs_Action\FILE_2ebb6bea_Freight in.md" "Done\FILE_2ebb6bea_Freight in.md"
+move "Needs_Action\Freight in.xlsx" "Done\Freight in.xlsx"
+```
+
+---
+
+## Dashboard.md Updates Needed
+
+Update the Dashboard.md with these changes:
+
+1. **Frontmatter:** Change `last_updated: 2026-03-02T17:57:23.756227Z` → `last_updated: 2026-03-02T19:20:00.000000Z`
+
+2. **Quick Status table:**
+   - `Completed Today`: `0` → `1`
+   - `Last Activity`: `2026-03-02 1
+2026-03-02 19:14:15,780 - Orchestrator - INFO - Qwen Code completed processing
+2026-03-02 19:14:15,782 - Orchestrator - INFO - Moved to Done: FILE_2ebb6bea_Freight in.md (Qwen processed)
+2026-03-02 19:14:15,784 - Orchestrator - INFO - Moved to Done: Freight in.xlsx (Source file)
+2026-03-02 19:14:15,820 - Orchestrator - INFO - Dashboard updated
+2026-03-02 19:14:15,829 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 19:14:25,830 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 19:14:25,831 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 19:14:25,866 - Orchestrator - INFO - Dashboard updated
+2026-03-02 19:14:25,884 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 19:14:35,885 - Orchestrator - INFO - 
+--- Cycle 2 ---
+2026-03-02 19:14:35,887 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 19:14:35,920 - Orchestrator - INFO - Dashboard updated
+2026-03-02 19:14:35,936 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 19:14:45,937 - Orchestrator - INFO - 
+--- Cycle 3 ---
+2026-03-02 19:14:45,939 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 19:14:45,974 - Orchestrator - INFO - Dashboard updated
+2026-03-02 19:14:45,994 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 19:14:55,995 - Orchestrator - INFO - 
+--- Cycle 4 ---
+2026-03-02 19:14:55,997 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 19:14:56,031 - Orchestrator - INFO - Dashboard updated
+2026-03-02 19:14:56,052 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 19:15:06,053 - Orchestrator - INFO - 
+--- Cycle 5 ---
+2026-03-02 19:15:06,054 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 19:15:06,089 - Orchestrator - INFO - Dashboard updated
+2026-03-02 19:15:06,107 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 19:15:11,874 - Orchestrator - INFO - 
+Stopped by user
+2026-03-02 19:28:53,517 - FileSystemWatcher - INFO - Watcher stopped by user
+2026-03-02 19:28:53,565 - FileSystemWatcher - INFO - Watcher shutdown complete
+2026-03-02 21:35:35,123 - Orchestrator - INFO - ============================================================
+2026-03-02 21:35:35,399 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 21:35:35,399 - Orchestrator - INFO - ============================================================
+2026-03-02 21:35:35,400 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 21:35:35,400 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 21:35:35,400 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 21:35:35,401 - Orchestrator - INFO - ============================================================
+2026-03-02 21:35:35,401 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 21:35:35,401 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:35:36,206 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:35:36,224 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 21:35:36,256 - FileSystemWatcher - INFO - Loaded 8 previously processed file hashes
+2026-03-02 21:35:36,257 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 21:35:36,258 - FileSystemWatcher - INFO - Starting FileSystemWatcher with watchdog (instant detection)
+2026-03-02 21:35:36,259 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 21:35:36,259 - FileSystemWatcher - INFO - Vault path: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 21:35:36,260 - FileSystemWatcher - INFO - Watching Inbox folder: F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Inbox
+2026-03-02 21:35:36,261 - FileSystemWatcher - INFO - Scanning for existing files in Inbox...
+2026-03-02 21:35:46,225 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 21:35:46,227 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:35:46,252 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:35:46,262 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=9
+2026-03-02 21:35:50,300 - FileSystemWatcher - INFO - Found existing file: Amazon.xlsx
+2026-03-02 21:35:50,300 - FileSystemWatcher - INFO - Found 1 existing file(s) to process
+2026-03-02 21:35:50,302 - FileSystemWatcher - INFO - Processing file: Amazon.xlsx
+2026-03-02 21:35:51,068 - FileSystemWatcher - INFO - Moved Amazon.xlsx to Needs_Action
+2026-03-02 21:35:51,069 - FileSystemWatcher - INFO - Created action file: FILE_0ece6699_Amazon.md
+2026-03-02 21:35:51,074 - FileSystemWatcher - INFO - Watchdog observer started - waiting for new files...
+2026-03-02 21:35:51,074 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-03-02 21:35:51,075 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 21:35:56,263 - Orchestrator - INFO - 
+--- Cycle 2 ---
+2026-03-02 21:35:56,264 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:35:56,265 - Orchestrator - INFO - Found 1 file(s) to process
+2026-03-02 21:35:56,265 - Orchestrator - INFO - ============================================================
+2026-03-02 21:35:56,265 - Orchestrator - INFO - AUTO-PROCESSING WITH QWEN CODE (FULL PERMISSIONS)
+2026-03-02 21:35:56,266 - Orchestrator - INFO - Files: 1
+2026-03-02 21:35:56,266 - Orchestrator - INFO -    - FILE_0ece6699_Amazon.md
+2026-03-02 21:35:56,266 - Orchestrator - INFO - ============================================================
+2026-03-02 21:35:56,266 - Orchestrator - INFO - Running Qwen Code with FULL PERMISSIONS...
+2026-03-02 21:37:23,357 - Orchestrator - INFO - Qwen output (first 1000 chars):
+2026-03-02 21:37:23,358 - Orchestrator - INFO - The xlsx file is binary. Based on my analysis:
+
+**Analysis:**
+- This is a simple file review task (Amazon.xlsx spreadsheet uploaded for processing)
+- No external actions required - just review and archive
+- According to Company Handbook: File operations within vault are auto-approved
+
+**Actions to take:**
+1. Move `FILE_0ece6699_Amazon.md` from Needs_Action to Done
+2. Move `Amazon.xlsx` from Needs_Action to Done  
+3. Update Dashboard.md
+
+Since I'm unable to execute file operations directly due to tool permission constraints, here are the exact commands to execute:
+
+```batch
+move "F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Needs_Action\FILE_0ece6699_Amazon.md" "F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Done\FILE_0ece6699_Amazon.md"
+move "F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Needs_Action\Amazon.xlsx" "F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Done\Amazon.xlsx"
+```
+
+**Dashboard.md updates needed:**
+- Keep "Pending Actions" at 0 (already 0)
+- Change "Complete
+2026-03-02 21:37:23,359 - Orchestrator - INFO - Qwen Code completed processing
+2026-03-02 21:37:24,213 - Orchestrator - INFO - Moved to Done: FILE_0ece6699_Amazon.md (Qwen processed)
+2026-03-02 21:37:24,415 - Orchestrator - INFO - Moved to Done: Amazon.xlsx (Source file)
+2026-03-02 21:37:25,396 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:37:25,404 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:37:35,405 - Orchestrator - INFO - 
+--- Cycle 3 ---
+2026-03-02 21:37:35,406 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:37:35,442 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:37:35,453 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:37:45,454 - Orchestrator - INFO - 
+--- Cycle 4 ---
+2026-03-02 21:37:45,455 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:37:45,685 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:37:45,692 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:37:55,693 - Orchestrator - INFO - 
+--- Cycle 5 ---
+2026-03-02 21:37:55,694 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:37:55,724 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:37:55,738 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:38:05,741 - Orchestrator - INFO - 
+--- Cycle 6 ---
+2026-03-02 21:38:05,741 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:38:05,758 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:38:05,769 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:38:15,771 - Orchestrator - INFO - 
+--- Cycle 7 ---
+2026-03-02 21:38:15,771 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:38:15,785 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:38:15,793 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:38:25,800 - Orchestrator - INFO - 
+--- Cycle 8 ---
+2026-03-02 21:38:25,807 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:38:25,831 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:38:25,840 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:38:35,841 - Orchestrator - INFO - 
+--- Cycle 9 ---
+2026-03-02 21:38:35,843 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:38:35,955 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:38:35,967 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:38:45,968 - Orchestrator - INFO - 
+--- Cycle 10 ---
+2026-03-02 21:38:45,969 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:38:45,998 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:38:46,006 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:38:56,007 - Orchestrator - INFO - 
+--- Cycle 11 ---
+2026-03-02 21:38:56,009 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:38:56,110 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:38:56,138 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:39:06,140 - Orchestrator - INFO - 
+--- Cycle 12 ---
+2026-03-02 21:39:06,141 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:39:06,158 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:39:06,173 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:39:16,174 - Orchestrator - INFO - 
+--- Cycle 13 ---
+2026-03-02 21:39:16,174 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:39:16,383 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:39:16,392 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:39:26,393 - Orchestrator - INFO - 
+--- Cycle 14 ---
+2026-03-02 21:39:26,487 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:39:26,553 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:39:26,561 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:39:36,562 - Orchestrator - INFO - 
+--- Cycle 15 ---
+2026-03-02 21:39:36,564 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:39:36,613 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:39:36,626 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:39:46,628 - Orchestrator - INFO - 
+--- Cycle 16 ---
+2026-03-02 21:39:46,628 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 21:39:46,649 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 21:39:46,659 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 21:39:49,268 - Orchestrator - INFO - 
+Stopped by user
+2026-03-02 21:49:30,177 - FileSystemWatcher - INFO - File created: NewAI.txt
+2026-03-02 21:51:42,526 - FileSystemWatcher - INFO - File created: Rag Chatbot.docx
+2026-03-02 21:55:27,480 - FileSystemWatcher - INFO - Loaded 9 previously processed file hashes
+2026-03-02 21:55:27,511 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 21:55:27,511 - FileSystemWatcher - INFO - Starting FileSystemWatcher with watchdog (instant detection)
+2026-03-02 21:55:27,512 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 21:55:27,513 - FileSystemWatcher - INFO - Vault path: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 21:55:27,513 - FileSystemWatcher - INFO - Watching Inbox folder: F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Inbox
+2026-03-02 21:55:27,514 - FileSystemWatcher - INFO - Scanning for existing files in Inbox...
+2026-03-02 21:55:27,517 - FileSystemWatcher - INFO - No existing files to process
+2026-03-02 21:55:27,522 - FileSystemWatcher - INFO - Watchdog observer started - waiting for new files...
+2026-03-02 21:55:27,522 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-03-02 21:55:27,523 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 21:57:27,987 - FileSystemWatcher - INFO - File created: ~$g Chatbot.docx
+2026-03-02 21:57:29,182 - FileSystemWatcher - INFO - Processing file: ~$g Chatbot.docx
+2026-03-02 21:57:29,185 - FileSystemWatcher - INFO - Moved ~$g Chatbot.docx to Needs_Action
+2026-03-02 21:57:29,186 - FileSystemWatcher - INFO - Created action file: FILE_aca22529_~$g Chatbot.md
+2026-03-02 21:57:29,187 - FileSystemWatcher - ERROR - Could not calculate hash for ~$g Chatbot.docx: [Errno 2] No such file or directory: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\~$g Chatbot.docx'
+2026-03-02 21:58:38,975 - FileSystemWatcher - INFO - File created: ~WRD0000.tmp
+2026-03-02 21:58:43,235 - FileSystemWatcher - INFO - File modified/new: ~WRD0000.tmp
+2026-03-02 21:58:43,238 - FileSystemWatcher - INFO - Processing file: ~WRD0000.tmp
+2026-03-02 21:58:43,331 - FileSystemWatcher - WARNING - Could not move file ~WRD0000.tmp: [WinError 2] The system cannot find the file specified
+2026-03-02 21:58:43,332 - FileSystemWatcher - INFO - File will remain in Inbox
+2026-03-02 21:58:43,334 - FileSystemWatcher - INFO - Created action file: FILE_e3e63e39_~WRD0000.md
+2026-03-02 21:58:43,335 - FileSystemWatcher - ERROR - Could not calculate hash for ~WRD0000.tmp: [Errno 2] No such file or directory: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\~WRD0000.tmp'
+2026-03-02 21:58:43,336 - FileSystemWatcher - INFO - File created: ~WRD0002.tmp
+2026-03-02 21:58:43,624 - FileSystemWatcher - INFO - Processing file: ~WRD0002.tmp
+2026-03-02 21:58:43,747 - FileSystemWatcher - WARNING - Could not move file ~WRD0002.tmp: [WinError 32] The process cannot access the file because it is being used by another process: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\~WRD0002.tmp'
+2026-03-02 21:58:43,748 - FileSystemWatcher - INFO - File will remain in Inbox
+2026-03-02 21:58:43,749 - FileSystemWatcher - INFO - Created action file: FILE_b980d009_~WRD0002.md
+2026-03-02 21:58:43,883 - FileSystemWatcher - ERROR - Could not calculate hash for ~WRD0002.tmp: [Errno 13] Permission denied: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\~WRD0002.tmp'
+2026-03-02 21:58:44,613 - FileSystemWatcher - ERROR - Could not calculate hash for ~WRD0002.tmp: [Errno 13] Permission denied: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\~WRD0002.tmp'
+2026-03-02 22:00:57,470 - FileSystemWatcher - INFO - File created: NewAI.txt
+2026-03-02 22:00:57,488 - FileSystemWatcher - INFO - Processing file: NewAI.txt
+2026-03-02 22:00:57,490 - FileSystemWatcher - INFO - Moved NewAI.txt to Needs_Action
+2026-03-02 22:00:57,491 - FileSystemWatcher - INFO - Created action file: FILE_af1f7fc2_NewAI.md
+2026-03-02 22:00:57,492 - FileSystemWatcher - ERROR - Could not calculate hash for NewAI.txt: [Errno 2] No such file or directory: 'F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault\\Inbox\\NewAI.txt'
+2026-03-02 22:47:13,606 - FileSystemWatcher - INFO - Watcher stopped by user
+2026-03-02 22:47:13,680 - FileSystemWatcher - INFO - Watcher shutdown complete
+2026-03-02 22:50:47,853 - FileSystemWatcher - INFO - Loaded 13 previously processed file hashes
+2026-03-02 22:50:47,887 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 22:50:47,889 - FileSystemWatcher - INFO - Starting FileSystemWatcher with watchdog (instant detection)
+2026-03-02 22:50:47,890 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 22:50:47,891 - FileSystemWatcher - INFO - Vault path: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 22:50:47,892 - FileSystemWatcher - INFO - Watching Inbox folder: F:\Personal-AI-Employee\bronze\AI_Employee_Vault\Inbox
+2026-03-02 22:50:47,893 - FileSystemWatcher - INFO - Scanning for existing files in Inbox...
+2026-03-02 22:50:47,953 - FileSystemWatcher - INFO - Found existing file: Amazon.docx
+2026-03-02 22:50:47,996 - FileSystemWatcher - INFO - Found existing file: Ecommerce.xlsx
+2026-03-02 22:50:47,997 - FileSystemWatcher - INFO - Found 2 existing file(s) to process
+2026-03-02 22:50:48,018 - FileSystemWatcher - INFO - Processing file: Amazon.docx
+2026-03-02 22:50:48,039 - FileSystemWatcher - INFO - Moved Amazon.docx to Needs_Action
+2026-03-02 22:50:48,040 - FileSystemWatcher - INFO - Created action file: FILE_765bac25_Amazon.md
+2026-03-02 22:50:48,041 - FileSystemWatcher - INFO - Processing file: Ecommerce.xlsx
+2026-03-02 22:50:48,124 - FileSystemWatcher - INFO - Moved Ecommerce.xlsx to Needs_Action
+2026-03-02 22:50:48,125 - FileSystemWatcher - INFO - Created action file: FILE_ef56421d_Ecommerce.md
+2026-03-02 22:50:48,130 - FileSystemWatcher - INFO - Watchdog observer started - waiting for new files...
+2026-03-02 22:50:48,130 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-03-02 22:50:48,131 - FileSystemWatcher - INFO - ============================================================
+2026-03-02 23:08:30,308 - FileSystemWatcher - INFO - Watcher stopped by user
+2026-03-02 23:08:30,326 - FileSystemWatcher - INFO - Watcher shutdown complete
+2026-03-02 23:45:32,312 - Orchestrator - INFO - ============================================================
+2026-03-02 23:45:32,345 - Orchestrator - INFO - AI EMPLOYEE - FULLY AUTOMATED
+2026-03-02 23:45:32,346 - Orchestrator - INFO - ============================================================
+2026-03-02 23:45:32,347 - Orchestrator - INFO - Vault: F:\Personal-AI-Employee\bronze\AI_Employee_Vault
+2026-03-02 23:45:32,348 - Orchestrator - INFO - Auto-processing: ENABLED
+2026-03-02 23:45:32,349 - Orchestrator - INFO - Check interval: 10 seconds
+2026-03-02 23:45:32,350 - Orchestrator - INFO - ============================================================
+2026-03-02 23:45:32,351 - Orchestrator - INFO - 
+Initial scan...
+2026-03-02 23:45:32,351 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 23:45:32,718 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 23:45:32,769 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 23:45:42,771 - Orchestrator - INFO - 
+--- Cycle 1 ---
+2026-03-02 23:45:42,772 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 23:45:42,815 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 23:45:42,847 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 23:45:52,848 - Orchestrator - INFO - 
+--- Cycle 2 ---
+2026-03-02 23:45:52,849 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 23:45:52,877 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 23:45:52,898 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 23:46:02,898 - Orchestrator - INFO - 
+--- Cycle 3 ---
+2026-03-02 23:46:02,899 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 23:46:02,911 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 23:46:02,920 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 23:46:12,921 - Orchestrator - INFO - 
+--- Cycle 4 ---
+2026-03-02 23:46:12,923 - Orchestrator - INFO - Running processing cycle...
+2026-03-02 23:46:12,967 - Orchestrator - INFO - Dashboard updated successfully
+2026-03-02 23:46:12,979 - Orchestrator - INFO - Status: Inbox=0, Needs_Action=0, Approved=0, Done=10
+2026-03-02 23:46:14,768 - Orchestrator - INFO - 
+Stopped by user

@@ -1,0 +1,9 @@
+Hello World!
+
+This is a test file for the AI Employee system.
+
+Please review this document and categorize it appropriately.
+
+Keywords: urgent, review needed
+
+Action required: File this document in the appropriate folder and log the action.

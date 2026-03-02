@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "29f1e55b1bd68b2c",
+    "type": "split",
+    "children": [
+      {
+        "id": "0568c7e672e6b722",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c59b415ff766eef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dashboard.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d5e11b844c310137",
+    "type": "split",
+    "children": [
+      {
+        "id": "92f2915bba96e409",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3adba5cad205696",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "dfd51b47c20f4833",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a93a2825a37188a2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9bc8f03f0ab32ec1",
+    "type": "split",
+    "children": [
+      {
+        "id": "41284e8fef5d854e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e605739b6c154589",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "a1c76b9cabdb12f1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "cf7fd2c05ca13e11",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f2273e74dee95524",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7657dd831bf67c99",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6c59b415ff766eef",
+  "lastOpenFiles": [
+    "Logs/2026-03-03.jsonl",
+    "Done/20260303_Ecommerce.xlsx",
+    "Done/20260303_FILE_eae595d4_Ecommerce.md",
+    "Done/20260303_Amazon.docx",
+    "Done/20260303_FILE_1560bb36_Amazon.md",
+    "Needs_Action/Ecommerce.xlsx",
+    "Needs_Action/FILE_eae595d4_Ecommerce.md",
+    "Needs_Action/Amazon.docx",
+    "Needs_Action/FILE_1560bb36_Amazon.md",
+    "Logs/2026-03-03.log",
+    "Inbox/Amazon.docx",
+    "Inbox/Ecommerce.xlsx",
+    "Business_Goals.md",
+    "Dashboard.md",
+    "Needs_Action/FILE_b980d009_~WRD0002.md",
+    "Needs_Action/FILE_aca22529_~$g Chatbot.md",
+    "Needs_Action/FILE_ef56421d_Ecommerce.md",
+    "Needs_Action/FILE_765bac25_Amazon.md",
+    "Needs_Action/FILE_e3e63e39_~WRD0000.md",
+    "Needs_Action/NewAI.txt",
+    "Needs_Action/FILE_af1f7fc2_NewAI.md",
+    "Needs_Action/~WRD0002.tmp",
+    "Inbox/~WRD0002.tmp",
+    "Done/20260302_FILE_0ece6699_Amazon.md",
+    "Needs_Action/FILE_0ece6699_Amazon.md",
+    "Done/20260302_FILE_b329be10_Data.md",
+    "Done/20260302_FILE_468ad832_Ecommerce.md",
+    "Done/20260302_FILE_2ebb6bea_Freight in.md",
+    "Skills/process-inbox.md",
+    "Company_Handbook.md",
+    "Needs_Action/FILE_2ebb6bea_Freight in.md",
+    "Needs_Action/FILE_b329be10_Data.md",
+    "Needs_Action/FILE_468ad832_Ecommerce.md",
+    "Done/20260228_FILE_13b6996c_ai.md",
+    "Needs_Action/FILE_13b6996c_ai.md",
+    "Done/20260228_FILE_edbf2e39_test_full_auto.md"
+  ]
+}

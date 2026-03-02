@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "editFiles": true,
+    "runCommands": true,
+    "moveFiles": true,
+    "deleteFiles": false,
+    "accessExternalAPIs": false,
+    "autoApprove": [
+      "move",
+      "copy",
+      "write",
+      "read",
+      "list",
+      "mkdir"
+    ]
+  },
+  "allowedCommands": [
+    "move",
+    "copy",
+    "dir",
+    "mkdir",
+    "del",
+    "type",
+    "echo"
+  ],
+  "allowedFolders": [
+    "F:\\Personal-AI-Employee\\bronze\\AI_Employee_Vault"
+  ],
+  "maxIterations": 50,
+  "timeout": 600
+}
