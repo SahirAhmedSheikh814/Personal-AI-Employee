@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-mcp-server",
+  "version": "1.0.0",
+  "description": "LinkedIn MCP Server for AI Employee Silver Tier",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.40.0",
+    "zod": "^3.22.0"
+  },
+  "keywords": [
+    "mcp",
+    "linkedin",
+    "social-media"
+  ],
+  "author": "AI Employee",
+  "license": "MIT"
+}

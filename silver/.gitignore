@@ -1,0 +1,369 @@
+# =============================================================================
+# Personal AI Employee - Silver Tier .gitignore
+# Protect credentials, tokens, and sensitive data
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# CREDENTIALS & TOKENS (CRITICAL - NEVER COMMIT)
+# -----------------------------------------------------------------------------
+# Gmail API credentials
+credentials.json
+*.json
+!package.json
+!skills-lock.json
+
+# Gmail OAuth token
+.gmail_token.json
+*_token.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# MCP server tokens
+mcp-servers/*/_token.json
+mcp-servers/*/token.json
+
+# -----------------------------------------------------------------------------
+# BROWSER DATA (LinkedIn Sessions)
+# -----------------------------------------------------------------------------
+# LinkedIn browser session data
+mcp-servers/linkedin-mcp/browser-data/
+mcp-servers/*/browser-data/
+*.browser-data/
+
+# Playwright browser installs
+.ms-playwright/
+
+# -----------------------------------------------------------------------------
+# PYTHON
+# -----------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# -----------------------------------------------------------------------------
+# NODE.JS
+# -----------------------------------------------------------------------------
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+out
+
+# Nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# -----------------------------------------------------------------------------
+# VAULT FILES (Obsidian)
+# -----------------------------------------------------------------------------
+# Logs that may contain sensitive info
+AI_Employee_Vault/Logs/*.log
+AI_Employee_Vault/Logs/*.jsonl
+AI_Employee_Vault/Logs/*.json
+
+# Processed files tracking
+AI_Employee_Vault/.processed_files
+AI_Employee_Vault/.qwen_permissions.json
+
+# Temporary files
+AI_Employee_Vault/*.tmp
+AI_Employee_Vault/*.temp
+
+# Contact database (may contain personal info)
+AI_Employee_Vault/Contacts/*.md
+
+# Accounting records (sensitive financial data)
+AI_Employee_Vault/Accounting/*.md
+
+# Invoices (sensitive financial data)
+AI_Employee_Vault/Invoices/*.md
+
+# Briefings (may contain sensitive business info)
+AI_Employee_Vault/Briefings/*.md
+
+# -----------------------------------------------------------------------------
+# OPERATING SYSTEM
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# IDE & EDITORS
+# -----------------------------------------------------------------------------
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# -----------------------------------------------------------------------------
+# LOGS & DATABASES
+# -----------------------------------------------------------------------------
+# Logs
+*.log
+db.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# -----------------------------------------------------------------------------
+# SENSITIVE DOCUMENTS
+# -----------------------------------------------------------------------------
+# Personal notes
+*.private.md
+*.secret.md
+*_private.md
+*_secret.md
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# -----------------------------------------------------------------------------
+# GITHUB ACTIONS
+# -----------------------------------------------------------------------------
+.github/workflows/*.yml
+!.github/workflows/ci.yml
+
+# -----------------------------------------------------------------------------
+# DOCUMENTATION (Optional - Keep if you want docs public)
+# -----------------------------------------------------------------------------
+# Keep these public:
+# - README.md
+# - QWEN.md
+# - Skills documentation
+# - Architecture diagrams
+
+# -----------------------------------------------------------------------------
+# WHAT TO COMMIT (For Reference)
+# -----------------------------------------------------------------------------
+# ✅ DO COMMIT:
+# - README.md
+# - QWEN.md
+# - All .py scripts (watchers, orchestrator)
+# - All .js MCP server files (index.js, package.json)
+# - Skills documentation (.md files in Skills/)
+# - .qwen/skills/ folder
+# - Vault structure (empty folders)
+# - Company_Handbook.md
+# - Business_Goals.md
+# - Dashboard.md (template)
+#
+# ❌ NEVER COMMIT:
+# - credentials.json
+# - .gmail_token.json
+# - .env files
+# - browser-data/
+# - Logs with sensitive data
+# - Contacts
+# - Accounting records
+# - Invoices
+# -----------------------------------------------------------------------------
