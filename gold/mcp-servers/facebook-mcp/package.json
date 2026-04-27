@@ -1,0 +1,25 @@
+{
+  "name": "facebook-mcp-server",
+  "version": "1.0.0",
+  "description": "Facebook Graph API MCP server for AI Employee - Gold Tier",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "facebook",
+    "mcp",
+    "ai-employee",
+    "gold-tier"
+  ],
+  "author": "AI Employee Project",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.4",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5"
+  }
+}

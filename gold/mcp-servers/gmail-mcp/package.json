@@ -1,0 +1,22 @@
+{
+  "name": "gmail-mcp-server",
+  "version": "1.0.0",
+  "description": "Gmail MCP Server for AI Employee Silver Tier",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "googleapis": "^140.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "gmail",
+    "email"
+  ],
+  "author": "AI Employee",
+  "license": "MIT"
+}

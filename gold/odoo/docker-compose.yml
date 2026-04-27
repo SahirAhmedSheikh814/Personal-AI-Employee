@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  # PostgreSQL database for Odoo
+  db:
+    image: postgres:15
+    container_name: ai_employee_odoo_db
+    environment:
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+      - POSTGRES_DB=postgres
+      - PGDATA=/var/lib/postgresql/data/pgdata
+    volumes:
+      - odoo-db-data:/var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    networks:
+      - odoo-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Odoo ERP Community Edition
+  odoo:
+    image: odoo:17.0
+    container_name: ai_employee_odoo
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      - HOST=db
+      - PORT=5432
+      - USER=odoo
+      - PASSWORD=odoo
+    ports:
+      - "8069:8069"
+    volumes:
+      - odoo-data:/var/lib/odoo
+      - ./odoo.conf:/etc/odoo/odoo.conf:ro
+    networks:
+      - odoo-network
+    restart: unless-stopped
+    command: --config=/etc/odoo/odoo.conf
+
+volumes:
+  odoo-db-data:
+    driver: local
+  odoo-data:
+    driver: local
+
+networks:
+  odoo-network:
+    driver: bridge
